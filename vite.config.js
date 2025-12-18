@@ -1,8 +1,9 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// https://vite.dev/config/
+// https://vitejs.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: '/Front_React/', 
+  // Ошибка была тут. Нужно указывать не полный URL, а только путь:
+  base: '/fb4/', 
 })
